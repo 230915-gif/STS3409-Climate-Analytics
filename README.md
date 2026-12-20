@@ -38,8 +38,9 @@ An interactive R Shiny dashboard is also developed to explore the dataset and pr
 |---|---|
 | `app1.R` | R Shiny dashboard source code |
 | `timor_leste_clean.csv` | Cleaned daily climate dataset |
-| `SCL_1_STS3409.pdf` | Final project report |
+| `SCL_1_STS3409.pdf` | Final report |
 | `README.md` | Project documentation |
+| `Presentation Slide Timor Leste.pdf` | Presentation Slide |
 
 ## Software and Packages
 
