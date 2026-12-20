@@ -1,5 +1,5 @@
 
-# STS3409 – Climate Analytics
+# STS3409 – Timor Leste Climate Analytics
 
 ## Project Overview
 
