@@ -51,11 +51,13 @@ This project uses R and the following packages:
 - dplyr
 - DT
 
-## Shiny Dashboard
+## Project Links
 
-The interactive dashboard is available at:
+The following links provide access to the project presentation, interactive dashboard and source code repository.
 
-[View the Published Shiny Dashboard](https://ainaadyriana.shinyapps.io/STS3409_Shiny_Dashboard/)
+- **Canva Presentation:** [View STS3409 Assignment 1 Slides](https://canva.link/79op4m4e7c2eev1)
+- **Shiny Dashboard:** [Access STS3409 Climate Dashboard](https://ainaadyriana.shinyapps.io/STS3409_Shiny_Dashboard/)
+- **GitHub Repository:** [STS3409 Assignment 1](PASTE-YOUR-ASSIGNMENT-1-GITHUB-LINK-HERE)
 
 ## Course Information
 
